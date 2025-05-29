@@ -2,13 +2,6 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Zepto – Minimal Terminal Text Editor</title>
-  <style>
-    body { font-family: sans-serif; line-height: 1.6; max-width: 900px; margin: auto; padding: 2em; }
-    h1, h2 { color: #333; }
-    hr { margin: 2em 0; }
-    .italiano { margin-top: 3em; border-top: 2px dashed #ccc; padding-top: 2em; }
-  </style>
 </head>
 <body>
 
