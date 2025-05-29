@@ -2,7 +2,6 @@
 <html lang="it">
 <head>
   <meta charset="UTF-8">
-  <title>Zepto – Documentazione per sviluppatori</title>
 </head>
 <body>
 
