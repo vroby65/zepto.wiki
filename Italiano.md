@@ -52,7 +52,7 @@ tcsetattr(0, TCSANOW, &raw);
 
 <h3>Evidenziazione della sintassi</h3>
 <p>La sintassi è definita tramite <strong>file di configurazione</strong> nella cartella:</p>
-<pre><code>~/.config/zepto/language/</code></pre>
+<pre><code>~/.config/zt/languages/</code></pre>
 
 <p>Ogni file ha estensione <code>.config</code> e contiene righe del tipo:</p>
 <pre><code>if 31
@@ -119,10 +119,10 @@ Con <code>Ctrl+Z</code> si effettua l’<strong>undo</strong>, con <code>Ctrl+Y<
 
 <h2>📂 Struttura dei file</h2>
 <ul>
-  <li><code>zepto.c</code> – sorgente principale</li>
+  <li><code>zt.c</code> – sorgente principale</li>
   <li><code>build</code> – script di compilazione</li>
   <li><code>install</code> – script di installazione/configurazione</li>
-  <li><code>language/</code> – file <code>.config</code> per evidenziazione sintassi</li>
+  <li><code>languages/</code> – file <code>.config</code> per evidenziazione sintassi</li>
 </ul>
 
 <hr>
